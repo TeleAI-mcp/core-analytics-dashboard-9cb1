@@ -1,2 +1,3 @@
-# core-analytics-dashboard-9cb1
+# Core Analytics Dashboard 9Cb1
+
 A analytics dashboard for modern development workflows.
